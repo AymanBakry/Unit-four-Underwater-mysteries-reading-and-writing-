@@ -5,12 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Underwater Wonders – Grade 8 – Unit 4 – Lesson 4 (Reading)</title>
 <style>
-:root{--navy:#05395a;--teal:#0a9bb0;--aqua:#d9f6fa;--sand:#ffd98e;--coral:#ff7a6b;--ok:#1fa971;--bad:#e5484d;--bg:#eefbfd}
+:root{--navy:#05395a;--teal:#0a9bb0;--aqua:#d9f6fa;--sand:#ffd98e;--coral:#ff7a6b;--ok:#1fa971;--bad:#e5484d}
 *{box-sizing:border-box}
-body{margin:0;font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:linear-gradient(#bff0f6,#eefbfd 40%);color:var(--navy);line-height:1.55;min-height:100vh}
+body{margin:0;font-family:"Segoe UI",Tahoma,Arial,sans-serif;font-size:1.1rem;background:linear-gradient(#bff0f6,#eefbfd 40%);color:var(--navy);line-height:1.55;min-height:100vh}
 header{background:linear-gradient(120deg,var(--navy),var(--teal));color:#fff;padding:12px 18px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:5}
-header h1{font-size:1.1rem;margin:0}
-header small{opacity:.85}
+header h1{font-size:1.2rem;margin:0}header small{opacity:.85}
 .tools{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
 button,select,textarea,input{font:inherit}
 .btn{background:var(--teal);color:#fff;border:0;border-radius:12px;padding:8px 14px;cursor:pointer;font-weight:600}
@@ -24,35 +23,32 @@ main{max-width:980px;margin:18px auto;padding:0 14px}
 .step{display:none;animation:in .4s}.step.on{display:block}
 @keyframes in{from{opacity:0;transform:translateY(10px)}}
 .card{background:#fff;border-radius:20px;padding:20px;margin-bottom:16px;box-shadow:0 6px 18px rgba(5,57,90,.1)}
-h2{margin:0 0 6px;font-size:1.6rem}h3{margin:.2em 0}
-.ar{display:block;direction:rtl;color:#4a7a93;font-size:.95em}
-body.noar .ar{display:none}
+h2{margin:0 0 6px;font-size:1.7rem}h3{margin:.2em 0}
 .hero{text-align:center;background:linear-gradient(135deg,var(--navy),var(--teal));color:#fff}
-.hero .big{font-size:4rem}.hero .ar{color:#cdeff5}
+.hero .big{font-size:4rem}
 .goal{display:flex;gap:10px;align-items:center;padding:10px;border-radius:12px;background:var(--aqua);margin:8px 0;cursor:pointer}
-.goal input{width:22px;height:22px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+.goal input{width:24px;height:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
 .flip{height:150px;perspective:700px;cursor:pointer}
 .flip>div{position:relative;width:100%;height:100%;transition:.5s;transform-style:preserve-3d}
 .flip.f>div{transform:rotateY(180deg)}
 .flip .a,.flip .b{position:absolute;inset:0;backface-visibility:hidden;border-radius:16px;padding:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
-.flip .a{background:var(--aqua);font-size:1.1rem;font-weight:700}.flip .a span{font-size:2rem}
-.flip .b{background:var(--navy);color:#fff;transform:rotateY(180deg);font-size:.88rem}
+.flip .a{background:var(--aqua);font-size:1.2rem;font-weight:700}.flip .a span{font-size:2.4rem}
+.flip .b{background:var(--navy);color:#fff;transform:rotateY(180deg);font-size:.95rem}
 .pairs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .pairs button,.opts button{border:2px solid var(--aqua);background:#fff;border-radius:14px;padding:10px;cursor:pointer;text-align:left;color:var(--navy)}
 .pairs button.sel{border-color:var(--teal);background:var(--aqua)}
 .ok{background:#d8f5e7!important;border-color:var(--ok)!important}.bad{background:#fde1e2!important;border-color:var(--bad)!important}
 .opts{display:grid;gap:8px;margin:8px 0}
-.q{font-weight:700;font-size:1.1rem;margin:0}
+.q{font-weight:700;font-size:1.2rem;margin:0}
 .fb{min-height:1.5em;font-weight:600}
-.text p{font-size:1.1rem}
 .sent.hl{background:#fff0a6;border-radius:6px;padding:0 2px}
 .sent.say{background:#bff0f6;border-radius:6px}
 .vw{border-bottom:2px dotted var(--coral);cursor:help;font-weight:600}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
 .vc{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);background:var(--navy);color:#fff;border-radius:16px;padding:12px 18px;display:none;z-index:9;max-width:92vw;text-align:center}
 .vc.on{display:block}
-.chips span{display:inline-block;margin:3px;padding:6px 12px;border-radius:20px;background:var(--aqua);cursor:pointer;border:2px solid transparent}
+.chips span{display:inline-block;margin:3px;padding:6px 14px;border-radius:20px;background:var(--aqua);cursor:pointer;border:2px solid transparent}
 .chips span.on{border-color:var(--teal);background:var(--sand)}
 select,textarea{border:2px solid var(--aqua);border-radius:10px;padding:6px;max-width:100%}
 textarea{width:100%;min-height:70px}
@@ -69,79 +65,70 @@ dialog{border:0;border-radius:20px;padding:20px;box-shadow:0 10px 40px rgba(0,0,
 <header>
   <div><h1>🌊 Underwater Wonders</h1><small>Impact 2 · Grade 8 · Unit 4 · Lesson 4: Reading</small></div>
   <div class="tools">
-    <span class="score">⭐ <b id="sc">0</b> / 150</span>
+    <span class="score">⭐ <b id="sc">0</b> / 130</span>
     <button class="btn" onclick="tm.showModal()">⏱ Timer</button>
     <button class="btn" onclick="pk.showModal()">🎲 Pick a student</button>
     <button class="btn" onclick="fs(1)">A+</button><button class="btn" onclick="fs(-1)">A−</button>
-    <button class="btn" onclick="document.body.classList.toggle('noar')">عربي</button>
   </div>
 </header>
 <nav id="nav"></nav>
 <main>
 
-<!-- 1 WELCOME -->
 <section class="step on" data-t="🏁 Start">
-  <div class="card hero"><div class="big">🤿🐠🛩️</div><h2>Underwater Mysteries</h2><p>Lesson 4 · Reading: <b>Underwater Wonders</b></p><span class="ar">استكشف أكبر حديقة ترفيهية تحت الماء في العالم – في البحرين!</span></div>
-  <div class="card"><h3>🎯 Lesson Objectives <small>(tick when you can do it)</small></h3>
-    <label class="goal"><input type="checkbox"> I can learn about underwater mysteries around the world and relate them to Bahrain. 🌍➡️🇧🇭</label>
-    <label class="goal"><input type="checkbox"> I can write a paragraph about Bahrain: beautiful beaches, tourists from all over the world, and famous pearls. ✍️</label>
-    <span class="ar">ضع علامة ✓ عندما تحقق الهدف</span></div>
+  <div class="card hero"><div class="big">🤿🐠✈️</div><h2>Hello! 👋</h2><p>Today we learn about the sea 🌊 and Bahrain 🇧🇭.</p></div>
+  <div class="card"><h3>🎯 Today I can...</h3>
+    <label class="goal"><input type="checkbox"> learn about amazing places under the sea, in the world and in Bahrain. 🌍➡️🇧🇭</label>
+    <label class="goal"><input type="checkbox"> write about Bahrain: beaches, tourists and pearls. ✍️</label></div>
 </section>
 
-<!-- 2 GETTING STARTED -->
-<section class="step" data-t="💭 Getting started">
-  <div class="card"><h2>Look and think!</h2><span class="ar">انظر إلى الصورة وفكّر</span>
+<section class="step" data-t="💭 Look and think">
+  <div class="card"><h2>Look and think! 👀</h2>
     <div class="big-t">🤿🐟🪸🐠</div>
-    <p class="q">Click a question, then discuss with your partner (Think – Pair – Share).</p>
+    <p class="q">Click a question. Talk to your partner.</p>
     <div class="row" id="gs"></div>
-    <div id="gsOut" class="card" style="background:var(--aqua)">👆 Choose a question.</div>
-    <h3>🌍 Underwater mysteries around the world → Bahrain</h3><span class="ar">اضغط على كل بطاقة لتعرف أكثر</span>
-    <details class="goal"><summary>🚢 The Titanic – North Atlantic Ocean</summary>A famous ship sank in 1912. It is very deep under the sea. Explorers visit it in special submarines.</details>
-    <details class="goal"><summary>🕳️ The Great Blue Hole – Belize</summary>A giant round hole in the sea. Divers come from all over the world to see it.</details>
-    <details class="goal"><summary>🪸 The Great Barrier Reef – Australia</summary>The biggest coral reef in the world. Thousands of sea animals live there.</details>
-    <details class="goal"><summary>🇧🇭 Bahrain – Dive Bahrain and pearls</summary>Our sea has a long pearl diving history. Today Dive Bahrain has a big plane under the water!</details>
-    <h3>Would you like to go diving?</h3>
+    <div id="gsOut" class="card" style="background:var(--aqua)">👆 Click a question.</div>
+    <h3>🌍 Amazing places under the sea</h3>
+    <details class="goal"><summary>🚢 The Titanic</summary>A big old ship is at the bottom of the sea.</details>
+    <details class="goal"><summary>🕳️ The Great Blue Hole (Belize)</summary>A giant round hole in the sea. Divers love it!</details>
+    <details class="goal"><summary>🪸 The Great Barrier Reef (Australia)</summary>A big coral home for many, many fish.</details>
+    <details class="goal"><summary>🇧🇭 Bahrain</summary>Bahrain has pearls 🦪 and a big plane under the sea ✈️!</details>
+    <h3>Would you like to dive?</h3>
     <div class="row"><button class="btn sand" onclick="vote('y')">👍 Yes!</button><button class="btn sand" onclick="vote('n')">👎 No</button><span id="votes"></span></div>
   </div>
 </section>
 
-<!-- 3 VOCAB -->
-<section class="step" data-t="📚 Vocabulary">
-  <div class="card"><h2>Before you read: Words</h2><span class="ar">اضغط على البطاقة لترى المعنى والترجمة 🔊 اضغط للنطق</span>
+<section class="step" data-t="📚 Words">
+  <div class="card"><h2>New words</h2><p>Click a card. Click 🔊 to listen.</p>
     <div class="grid" id="cards"></div></div>
-  <div class="card"><h3>🧩 Match the word with its meaning</h3><span class="ar">اضغط الكلمة ثم معناها</span>
+  <div class="card"><h3>🧩 Match the word with its meaning</h3><p>Click a word. Then click its meaning.</p>
     <div class="pairs" id="match"></div><div class="fb" id="mfb"></div></div>
 </section>
 
-<!-- 4 READING -->
-<section class="step" data-t="📖 Reading">
-  <div class="card"><h2>While you read</h2><span class="ar">استمع ثم اقرأ. اضغط على الكلمات المسطّرة لمعرفة معناها.</span>
+<section class="step" data-t="📖 Read">
+  <div class="card"><h2>Dive Bahrain</h2><p>Listen and read. Click the words with a dotted line.</p>
     <div class="row"><button class="btn" onclick="readAll()">🔊 Listen</button><button class="btn ghost" onclick="stopRead()">⏹ Stop</button>
     <label>Speed <select id="spd"><option value=".7">🐢 Slow</option><option value=".9" selected>Normal</option><option value="1.1">🐇 Fast</option></select></label></div>
     <div class="text" id="rd"></div></div>
 </section>
 
-<!-- 5 QUIZ -->
 <section class="step" data-t="❓ Questions">
-  <div class="card"><h2>After you read: Answer</h2><span class="ar">اختر الإجابة الصحيحة. اضغط 💡 إذا احتجت مساعدة.</span>
-    <details><summary><b>📄 Need more help? Open the text (optional)</b></summary><div class="text" id="qp"></div></details></div>
+  <div class="card"><h2>Questions</h2><p>Choose the answer. Click 💡 for help.</p>
+    <details><summary><b>📄 Open the text</b></summary><div class="text" id="qp"></div></details></div>
   <div id="quiz"></div>
 </section>
 
-<!-- 6 TRUE FALSE -->
 <section class="step" data-t="✅ True / False">
-  <div class="card"><h2>True or False?</h2><span class="ar">صح أم خطأ؟</span><div id="tf"></div></div>
+  <div class="card"><h2>True or False?</h2><div id="tf"></div></div>
 </section>
 
-<!-- 7 FINALLY -->
 <section class="step" data-t="🏆 Finally">
-  <div class="card"><h3>1) Choose 3 new words you learnt</h3><div class="chips" id="pick"></div><div class="fb" id="pfb"></div></div>
-  <div class="card"><h3>2) Complete the sentences</h3><div id="fill"></div></div>
-  <div class="card"><h3>3) ✍️ Write a paragraph about Bahrain 🇧🇭</h3><span class="ar">اكتب فقرة: شواطئ جميلة، سياح من كل العالم، وشهرة اللؤلؤ. اختر مستواك:</span>
+  <div class="card"><h3>1) Click 3 new words you learnt</h3><div class="chips" id="pick"></div><div class="fb" id="pfb"></div></div>
+  <div class="card"><h3>2) Choose the right word</h3><div id="fill"></div></div>
+  <div class="card"><h3>3) ✍️ Write about Bahrain 🇧🇭</h3><p>Choose your level:</p>
     <div class="row"><button class="btn" onclick="lv('C')">Levels C ⭐</button><button class="btn" onclick="lv('B')">Levels B ⭐⭐</button><button class="btn" onclick="lv('A')">Levels A ⭐⭐⭐</button></div>
     <div id="lvbox"></div></div>
   <div class="card hero"><h2>Your result</h2><div class="big-t" id="res">⭐ 0</div><div id="rank"></div><button class="btn sand" onclick="confetti()">🎉 Celebrate</button>
-  <p>Thank you! This is the end of the lesson. 🌊</p></div>
+  <p>Well done! This is the end of the lesson. 🌊</p></div>
 </section>
 
 <div class="foot"><button class="btn ghost" onclick="go(cur-1)">⬅ Back</button><button class="btn" onclick="go(cur+1)">Next ➡</button></div>
@@ -154,69 +141,69 @@ dialog{border:0;border-radius:20px;padding:20px;box-shadow:0 10px 40px rgba(0,0,
   <button class="btn" onclick="tstart()">Start</button><button class="btn ghost" onclick="tstop()">Pause</button></div>
   <button class="btn ghost" onclick="tm.close()">Close</button></dialog>
 <dialog id="pk"><h3>🎲 Pick a student</h3>
-  <textarea id="names" placeholder="One name per line / اسم في كل سطر"></textarea>
+  <textarea id="names" placeholder="One name on each line"></textarea>
   <div class="big-t" id="pn">?</div>
   <div class="row"><button class="btn" onclick="pick()">Pick!</button><button class="btn ghost" onclick="pk.close()">Close</button></div></dialog>
 
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const sh=a=>[...a].sort(()=>Math.random()-.5);
-/* ---------- score ---------- */
+/* score */
 let score=0;const done=new Set();
-function award(id,p){if(done.has(id))return;done.add(id);score+=p;$('#sc').textContent=score;ding();}
+function award(id,p){if(done.has(id))return;done.add(id);score+=p;$('#sc').textContent=score;ding()}
 function ding(){try{const c=new (window.AudioContext||webkitAudioContext)(),o=c.createOscillator();o.frequency.value=660;o.connect(c.destination);o.start();o.stop(c.currentTime+.12)}catch(e){}}
-function say(t,r=.9,end){if(!window.speechSynthesis)return;const u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=r;if(end)u.onend=end;speechSynthesis.speak(u);}
+function say(t,r=.9,end){if(!window.speechSynthesis)return;const u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=r;if(end)u.onend=end;speechSynthesis.speak(u)}
 function fs(d){const h=document.documentElement;h.style.fontSize=(parseFloat(getComputedStyle(h).fontSize)+d*2)+'px'}
-/* ---------- navigation ---------- */
+/* navigation */
 const steps=$$('.step');let cur=0;
 steps.forEach((s,i)=>{const b=document.createElement('button');b.textContent=s.dataset.t;b.onclick=()=>go(i);$('#nav').append(b)});
-function go(i){if(i<0||i>=steps.length)return;cur=i;steps.forEach((s,k)=>s.classList.toggle('on',k===i));$$('#nav button').forEach((b,k)=>b.classList.toggle('on',k===i));speechSynthesis&&speechSynthesis.cancel();scrollTo(0,0);if(i===6)result()}
+function go(i){if(i<0||i>=steps.length)return;cur=i;steps.forEach((s,k)=>s.classList.toggle('on',k===i));$$('#nav button').forEach((b,k)=>b.classList.toggle('on',k===i));window.speechSynthesis&&speechSynthesis.cancel();scrollTo(0,0);if(i===6)result()}
 go(0);
-/* ---------- getting started ---------- */
-const gq=[['📍 Where was this picture taken?','It was taken under the sea / in the Arabian Gulf, maybe in Bahrain.','أين التُقطت الصورة؟'],['👀 What would you see there?','I would see fish, coral reefs, divers, ships ...','ماذا سترى هناك؟'],['🤿 Would you like to go diving? Why / why not?','I would / wouldn’t like to go diving because ...','هل تحب الغوص؟ لماذا؟']];
-gq.forEach(q=>{const b=document.createElement('button');b.className='btn';b.textContent=q[0];b.onclick=()=>{$('#gsOut').innerHTML=`<b>${q[0]}</b><span class="ar">${q[2]}</span><br>💬 Sentence starter: <i>${q[1]}</i>`};$('#gs').append(b)});
+/* look and think */
+const gq=[['👀 What can you see under the sea?','I can see fish and coral.'],['🌊 Do you like the sea? Why?','I like the sea because it is beautiful.'],['🤿 Would you like to dive?','I would like to dive because it is fun.']];
+gq.forEach(q=>{const b=document.createElement('button');b.className='btn';b.textContent=q[0];b.onclick=()=>{$('#gsOut').innerHTML=`<b>${q[0]}</b><br>💬 Say: <i>${q[1]}</i>`};$('#gs').append(b)});
 const vt={y:0,n:0};function vote(k){vt[k]++;$('#votes').textContent=`👍 ${vt.y}   👎 ${vt.n}`}
-/* ---------- vocabulary ---------- */
-const V=[['underwater habitat','🏠','موطن تحت الماء','a natural home for sea plants and animals'],['ship','🚢','سفينة','a big boat'],['visitors','🧑‍🤝‍🧑','الزوار','people who come to see a place'],['coral reefs','🪸','الشعاب المرجانية','colourful structures under the sea made by tiny animals'],['pearl merchant','💰','تاجر لؤلؤ','a person who buys and sells pearls'],['marine life','🐠','الحياة البحرية','animals and plants that live in the sea'],['dive','🤿','يغوص','to jump or go down into water'],['theme park','🎡','مدينة ملاهي','a big park with rides and attractions'],['explore','🧭','يستكشف','to travel around a place to learn about it'],['pearl','⚪','لؤلؤة','a small round white jewel from an oyster'],['swim','🏊','يسبح','to move through water'],['environment','🌍','البيئة','the natural world around us'],['remains','🧱','بقايا','what is left of something old or broken'],['identify','🔍','يحدد / يتعرّف على','to recognise and name something'],['examine','🔬','يفحص','to look at something carefully'],['submerged','🌊','مغمور','under water'],['artificial','🛠️','اصطناعي','made by people, not natural'],['awareness','💡','وعي','knowing about a problem or an idea']];
-V.forEach(v=>{const d=document.createElement('div');d.className='flip';d.innerHTML=`<div><div class="a"><span>${v[1]}</span>${v[0]}</div><div class="b"><b>${v[2]}</b><br>${v[3]}<br><button class="btn sand" style="margin-top:6px">🔊</button></div></div>`;d.onclick=e=>{if(e.target.tagName==='BUTTON'){say(v[0]);return}d.classList.toggle('f');say(v[0])};$('#cards').append(d)});
-const M=V.slice(12);let L=sh(M),R=sh(M),sel=null,mc=0;
-function drawM(){const box=$('#match');box.innerHTML='';[L,R].forEach((arr,c)=>{const col=document.createElement('div');col.style.display='grid';col.style.gap='8px';arr.forEach(v=>{const b=document.createElement('button');b.textContent=c?v[3]:v[0]+' '+v[1];b.dataset.w=v[0];b.onclick=()=>{if(b.classList.contains('ok'))return;if(!c){$$('#match .sel').forEach(x=>x.classList.remove('sel'));sel=b;b.classList.add('sel');return}if(!sel){$('#mfb').textContent='Choose a word first 👈';return}if(sel.dataset.w===b.dataset.w){sel.classList.replace('sel','ok');b.classList.add('ok');sel=null;mc++;$('#mfb').textContent='✅ Great!';if(mc===M.length){award('match',10);$('#mfb').textContent='🎉 All matched!'}}else{b.classList.add('bad');setTimeout(()=>b.classList.remove('bad'),600);$('#mfb').textContent='Try again 🙂'}};col.append(b)});box.append(col)})}
+/* words */
+const V=[['sea','🌊','a very big water place'],['fish','🐠','an animal that lives in water'],['coral','🪸','a colourful home for fish in the sea'],['pearl','⚪','a small white jewel from the sea'],['dive','🤿','go down into the water'],['swim','🏊','move in the water'],['plane','✈️','a machine that flies'],['ship','🚢','a very big boat'],['beach','🏖️','sand next to the sea'],['tourist','🧳','a person who visits a country'],['treasure','💎','gold and jewels'],['visit','🚶','go to see a place']];
+V.forEach(v=>{const d=document.createElement('div');d.className='flip';d.innerHTML=`<div><div class="a"><span>${v[1]}</span>${v[0]}</div><div class="b"><b>${v[0]}</b><br>${v[2]}<br><button class="btn sand" style="margin-top:6px">🔊</button></div></div>`;d.onclick=e=>{if(e.target.tagName==='BUTTON'){say(v[0]);return}d.classList.toggle('f');say(v[0])};$('#cards').append(d)});
+const M=[V[2],V[3],V[4],V[8],V[9],V[10]];let L=sh(M),R=sh(M),sel=null,mc=0;
+function drawM(){const box=$('#match');box.innerHTML='';[L,R].forEach((arr,c)=>{const col=document.createElement('div');col.style.display='grid';col.style.gap='8px';arr.forEach(v=>{const b=document.createElement('button');b.textContent=c?v[2]:v[1]+' '+v[0];b.dataset.w=v[0];b.onclick=()=>{if(b.classList.contains('ok'))return;if(!c){$$('#match .sel').forEach(x=>x.classList.remove('sel'));sel=b;b.classList.add('sel');return}if(!sel){$('#mfb').textContent='Click a word first 👈';return}if(sel.dataset.w===b.dataset.w){sel.classList.replace('sel','ok');b.classList.add('ok');sel=null;mc++;$('#mfb').textContent='✅ Great!';if(mc===M.length){award('match',10);$('#mfb').textContent='🎉 All matched!'}}else{b.classList.add('bad');setTimeout(()=>b.classList.remove('bad'),600);$('#mfb').textContent='Try again 🙂'}};col.append(b)});box.append(col)})}
 drawM();
-/* ---------- text ---------- */
-const S=['Dive Bahrain is the biggest underwater park in the world.','It is in the sea of Bahrain.','There is a big plane under the water. It is a Boeing 747.','Divers can swim around the plane and look inside it.','You can also visit Bait Al Nokhitha. It is a copy of an old pearl merchant’s house.','There are artificial coral reefs and beautiful statues too.','These places are a safe home for fish and sea plants.','Scientists can study marine life here.','The park also teaches visitors to protect the sea.','Dive Bahrain wants to add more things, like sunken ships.','It is already an exciting place to explore!'];
-const re=/\b(underwater habitat|marine life|coral reefs|pearl merchant|remains|identify|examine|submerged|artificial|awareness|preserving|explore)\b/gi;
-function passage(box){box.innerHTML='<p></p><p></p>';S.forEach((s,i)=>{const sp=document.createElement('span');sp.className='sent';sp.dataset.s=i;sp.innerHTML=s.replace(re,'<span class="vw">$1</span>')+' ';box.children[i<6?0:1].append(sp)});$$('#'+box.id+' .vw').forEach(w=>w.onclick=()=>{let k=w.textContent.toLowerCase();if(k==='preserving')k='preserve';const v=V.find(x=>x[0]===k)||['preserve','🛡️','يحافظ على','to keep something safe'];$('#vc').innerHTML=`${v[1]} <b>${v[0]}</b> = ${v[2]}<br>${v[3]}<br><button class="btn sand" onclick="say('${v[0]}')">🔊</button> <button class="btn ghost" onclick="$('#vc').classList.remove('on')">✖</button>`;$('#vc').classList.add('on')})}
+/* text */
+const S=['Dive Bahrain is a big park under the sea.','It is in Bahrain.','There is a big plane under the water.','Divers can swim near the plane.','There are coral and fish too.','Fish have a safe home here.','Many tourists come to dive.','Dive Bahrain is a fun place!'];
+const re=/\b(coral|plane|tourists|fish|swim|divers|dive)\b/gi;
+function passage(box){box.innerHTML='<p></p><p></p>';S.forEach((s,i)=>{const sp=document.createElement('span');sp.className='sent';sp.dataset.s=i;sp.innerHTML=s.replace(re,'<span class="vw">$1</span>')+' ';box.children[i<4?0:1].append(sp)});$$('#'+box.id+' .vw').forEach(w=>w.onclick=()=>{let k=w.textContent.toLowerCase();if(k==='tourists')k='tourist';if(k==='divers')k='dive';const v=V.find(x=>x[0]===k);$('#vc').innerHTML=`${v[1]} <b>${v[0]}</b> = ${v[2]}<br><button class="btn sand" onclick="say('${v[0]}')">🔊</button> <button class="btn ghost" onclick="$('#vc').classList.remove('on')">✖</button>`;$('#vc').classList.add('on')})}
 passage($('#rd'));passage($('#qp'));
-let tok=0;function stopRead(){tok++;speechSynthesis&&speechSynthesis.cancel();$$('.say').forEach(x=>x.classList.remove('say'))}
+let tok=0;function stopRead(){tok++;window.speechSynthesis&&speechSynthesis.cancel();$$('.say').forEach(x=>x.classList.remove('say'))}
 function readAll(){stopRead();const my=tok,r=+$('#spd').value;let i=0;(function nx(){$$('#rd .say').forEach(x=>x.classList.remove('say'));if(my!==tok||i>=S.length)return;$(`#rd [data-s="${i}"]`).classList.add('say');say(S[i],r,()=>{i++;nx()})})()}
-/* ---------- quiz ---------- */
-function mcq(box,o){box.className='card';box.innerHTML=`<p class="q">${o.q}</p><div class="opts"></div><div class="fb"></div><button class="btn ghost">💡 Hint</button>`;let tries=0,ok=false;const fb=box.querySelector('.fb');
-sh(o.o.map((t,i)=>[t,i===0])).forEach(([t,c])=>{const b=document.createElement('button');b.textContent=t;b.onclick=()=>{if(ok)return;tries++;if(c){ok=true;b.classList.add('ok');fb.innerHTML='✅ Correct! '+(o.f?`<br>🗣️ Say it: <i>${o.f}</i>`:'');award(o.id,tries===1?o.p:Math.ceil(o.p/2))}else{b.classList.add('bad');b.disabled=true;fb.textContent='❌ Try again'}};box.querySelector('.opts').append(b)});
-box.querySelector('.btn').onclick=()=>{if(o.h==null){fb.textContent='💡 '+o.t;return}$$('#qp .hl').forEach(x=>x.classList.remove('hl'));$(`#qp [data-s="${o.h}"]`).classList.add('hl');$('details').open=true;fb.textContent='💡 Read the highlighted sentence in the text.'}}
+/* quiz */
+function mcq(box,o){box.className='card';box.innerHTML=`<p class="q">${o.q}</p><div class="opts"></div><div class="fb"></div><button class="btn ghost">💡 Help</button>`;let tries=0,ok=false;const fb=box.querySelector('.fb');
+sh(o.o.map((t,i)=>[t,i===0])).forEach(([t,c])=>{const b=document.createElement('button');b.textContent=t;b.onclick=()=>{if(ok)return;tries++;if(c){ok=true;b.classList.add('ok');fb.innerHTML='✅ Yes!<br>🗣️ Say it: <i>'+o.f+'</i>';award(o.id,tries===1?10:5)}else{b.classList.add('bad');b.disabled=true;fb.textContent='❌ Try again'}};box.querySelector('.opts').append(b)});
+box.querySelector('.btn').onclick=()=>{if(o.h==null){fb.textContent='💡 '+o.t;return}$$('#qp .hl').forEach(x=>x.classList.remove('hl'));$(`#qp [data-s="${o.h}"]`).classList.add('hl');$('details').open=true;fb.textContent='💡 Look at the yellow sentence.'}}
 const Q=[
-{id:'q0',q:'1) Where do fish and coral reefs live? 🐠',o:['In the sea','In the desert','On a mountain'],t:'Fish need water to live. 💧',f:'Fish and coral reefs live in the sea.',p:10},
-{id:'q1',q:'2) What can divers find at the bottom of the sea from long ago? ⚓',o:['Old ships and treasures','Snow and ice','New cars'],t:'Think about the word “mystery”: old and secret things.',f:'Divers can find old ships and treasures under the sea.',p:10},
-{id:'q2',q:'3) What do divers use to breathe under water? 🤿',o:['An air tank','A hat','Sandals'],t:'It is on the diver’s back.',f:'Divers use an air tank to breathe under water.',p:10},
-{id:'q3',q:'4) In which country is Dive Bahrain? 🌍',o:['Bahrain','Japan','Egypt'],t:'Look at the name! 😉',f:'Dive Bahrain is in Bahrain.',p:10},
-{id:'q4',q:'5) What big thing can you see under water at Dive Bahrain? ✈️',o:['A Boeing 747 airplane','A mountain','A train'],h:2,f:'You can see a sunken Boeing 747 at Dive Bahrain.',p:10},
-{id:'q5',q:'6) In the past, Bahrain was famous for ... 🦪',o:['Pearl diving','Skiing','Ice fishing'],t:'Think about Bait Al Nokhitha, the pearl merchant’s house.',f:'Bahrain was famous for pearl diving.',p:10},
-{id:'q6',q:'7) Why should we protect the sea? 🌊',o:['Because sea animals and plants live there','Because it is cold','Because it is far'],t:'Think about fish, turtles and coral.',f:'We protect the sea because marine life lives there.',p:10}];
+{id:'q0',q:'1) Where do fish live? 🐠',o:['In the sea','In a car','In a school'],t:'Fish need water. 💧',f:'Fish live in the sea.'},
+{id:'q1',q:'2) What do divers do? 🤿',o:['They swim under the water','They fly in the sky','They sleep in a bed'],t:'Divers go into the water.',f:'Divers swim under the water.'},
+{id:'q2',q:'3) Where is Dive Bahrain? 🌍',o:['In Bahrain','In Japan','In Egypt'],h:1,f:'Dive Bahrain is in Bahrain.'},
+{id:'q3',q:'4) What is under the water at Dive Bahrain? ✈️',o:['A big plane','A big train','A big school'],h:2,f:'There is a big plane under the water.'},
+{id:'q4',q:'5) Bahrain is famous for ... 🦪',o:['pearls','snow','mountains'],t:'Think about old pearl divers.',f:'Bahrain is famous for pearls.'},
+{id:'q5',q:'6) Why do we keep the sea clean? 🌊',o:['Fish and coral live there','The sea is far','The sea is cold'],t:'Think about fish and coral.',f:'We keep the sea clean for fish and coral.'}];
 Q.forEach(q=>{const d=document.createElement('div');$('#quiz').append(d);mcq(d,q)});
-/* ---------- true / false ---------- */
-const T=[['Fish and coral reefs live under the sea.',1,'Marine life lives in the sea. 🐠'],['Divers can explore old sunken ships under the sea.',1,'Sunken ships are a great place to explore. 🚢'],['Dive Bahrain is in Japan.',0,'No! Dive Bahrain is in Bahrain. 🇧🇭'],['You can see an underwater airplane at Dive Bahrain.',1,'Yes! There is a sunken Boeing 747. ✈️'],['We do not need to protect the sea.',0,'No! We must protect the sea and marine life. 🐢']];
-T.forEach((t,i)=>{const d=document.createElement('div');d.className='card';d.innerHTML=`<p class="q">${t[0]}</p><div class="row"><button class="btn">✅ True</button><button class="btn sand">❌ False</button></div><div class="fb"></div>`;let n=0,fin=0;d.querySelectorAll('button').forEach((b,k)=>b.onclick=()=>{if(fin)return;n++;const right=(k===0)===!!t[1];if(right){fin=1;d.querySelector('.fb').innerHTML=`✅ Yes! ${t[2]}`;award('tf'+i,n===1?5:2)}else d.querySelector('.fb').textContent='❌ Look again!'});$('#tf').append(d)});
-/* ---------- finally ---------- */
-const NW=['remains','identify','examine','submerged','artificial','awareness','habitat','explore'];let pc=0;
-NW.forEach(w=>{const s=document.createElement('span');s.textContent=w;s.onclick=()=>{if(s.classList.contains('on')){s.classList.remove('on');pc--}else if(pc<3){s.classList.add('on');pc++}$('#pfb').textContent=pc+'/3';if(pc===3){award('pick',10);$('#pfb').textContent='✅ Great choice!'}};$('#pick').append(s)});
-const F=[['The detective has ','identified',' the thief.'],['You need a doctor to ','examine',' your foot before you go home.'],['Sunken ships could provide an underwater ','habitat',' for plants and fish.']],opts=['identified','examine','habitat','remains'];
+/* true false */
+const T=[['Fish live in the sea.',1,'Yes! Fish live in the sea. 🐠'],['Dive Bahrain is in Japan.',0,'No! Dive Bahrain is in Bahrain. 🇧🇭'],['There is a plane under the water at Dive Bahrain.',1,'Yes! A big plane is there. ✈️'],['Bahrain is famous for pearls.',1,'Yes! Pearls are our sea treasure. ⚪'],['Divers fly in the sky.',0,'No! Divers swim under the water. 🤿']];
+T.forEach((t,i)=>{const d=document.createElement('div');d.className='card';d.innerHTML=`<p class="q">${t[0]}</p><div class="row"><button class="btn">✅ True</button><button class="btn sand">❌ False</button></div><div class="fb"></div>`;let n=0,fin=0;d.querySelectorAll('button').forEach((b,k)=>b.onclick=()=>{if(fin)return;n++;if((k===0)===!!t[1]){fin=1;d.querySelector('.fb').textContent='✅ '+t[2];award('tf'+i,n===1?5:2)}else d.querySelector('.fb').textContent='❌ Try again!'});$('#tf').append(d)});
+/* finally */
+const NW=['coral','pearl','dive','swim','plane','beach','tourist','treasure'];let pc=0;
+NW.forEach(w=>{const s=document.createElement('span');s.textContent=w;s.onclick=()=>{if(s.classList.contains('on')){s.classList.remove('on');pc--}else if(pc<3){s.classList.add('on');pc++}$('#pfb').textContent=pc+'/3';if(pc===3){award('pick',10);$('#pfb').textContent='✅ Great!'}};$('#pick').append(s)});
+const F=[['Fish live in the ','sea','.'],['Divers ','swim',' under the water.'],['A ','pearl',' is a small white jewel.']],opts=['sea','swim','pearl','beach'];
 F.forEach((f,i)=>{const p=document.createElement('p');p.append(f[0]);const s=document.createElement('select');s.innerHTML='<option>?</option>'+sh(opts).map(o=>`<option>${o}</option>`).join('');s.onchange=()=>{if(s.value===f[1]){s.style.background='#d8f5e7';award('f'+i,5)}else s.style.background='#fde1e2'};p.append(s,f[2]);$('#fill').append(p)});
+/* writing levels */
 const LV={
-C:{st:'( * )',min:20,ideas:['Where is Bahrain? (island, Gulf, capital)','Describe the beaches of Bahrain (sand, sea, weather, what you can do)','Why do tourists like Bahrain?','Draw a Bahrain beach or a pearl.'],wb:'Bahrain, island, Gulf, beach, sea, sand, sun, warm, beautiful, tourists, visit, swim, pearls, famous, because, like'},
-B:{st:'( ** )',min:40,ideas:['Introduce Bahrain (island, Gulf, capital, people)','Describe the beaches (sand, water, activities)','Why do tourists from around the world visit Bahrain?','What is Bahrain famous for?','What can tourists do in Bahrain? Explain one.','Draw Bahrain.']},
-A:{st:'( *** )',min:60,ideas:['Introduce Bahrain (island, Gulf, capital, people)','Describe the beaches (sand, water, activities)','Why do tourists from around the world visit Bahrain?','Bahrain is famous for pearls. How did pearl diving help Bahrain in the past?','What are the good and bad points of tourism? Explain one.','If you invite a friend from another country, which place in Bahrain would you show and why?','Draw Bahrain. (Optional)']}};
+C:{st:'( * )',min:15,ideas:['Where is Bahrain?','What can you do at the beach?','Why do tourists like Bahrain?','Draw a beach or a pearl.'],wb:'Bahrain, island, beach, sea, sand, sun, swim, tourists, visit, pearls, famous, beautiful, because, like'},
+B:{st:'( ** )',min:30,ideas:['Where is Bahrain?','Describe the beaches.','Why do tourists visit Bahrain?','What is Bahrain famous for?','What do you like to do at the beach?','Draw Bahrain.']},
+A:{st:'( *** )',min:45,ideas:['Tell us about Bahrain.','Describe the beaches.','Why do tourists come from many countries?','Why are pearls important for Bahrain?','Tell us one good point and one bad point about many tourists.','Which place in Bahrain would you show a friend? Why?','Draw Bahrain. (Optional)']}};
 let lk='C',wt;
 function lv(k){lk=k;const L=LV[k];clearInterval(wt);$('#lvbox').innerHTML=`<div style="background:linear-gradient(90deg,#ee7b3a,#3f5f86);border-radius:12px;padding:8px 14px;display:flex;justify-content:space-between;align-items:center;color:#fff;margin-top:8px"><b style="background:#fff;color:var(--navy);padding:4px 14px;border-radius:12px">Levels ${k}</b><b id="lt" style="background:#000;padding:2px 12px;border-radius:6px;font-size:1.5rem">10:00</b><span style="font-size:1.8rem">🇧🇭</span></div>
-<p><b>Write a paragraph about Bahrain 🏖️⚪, including the following ideas. ${L.st}</b> <button class="btn ghost" onclick="ltm()">▶ Start 10:00</button></p>
+<p><b>Write a paragraph about Bahrain 🏖️⚪. Use these ideas. ${L.st}</b> <button class="btn ghost" onclick="ltm()">▶ Start 10:00</button></p>
 <ol>${L.ideas.map(i=>'<li>'+i+'</li>').join('')}</ol>${L.wb?'<div style="border:2px solid var(--navy);border-radius:10px;padding:8px"><b>Word bank:</b> '+L.wb+'</div>':''}
 <textarea id="wr" style="min-height:160px;margin-top:8px" placeholder="Hi, ..."></textarea>
 <p>🎨 Drawing:</p><canvas id="dc" width="500" height="170" style="border:2px dashed var(--teal);border-radius:10px;max-width:100%;touch-action:none;background:#fff"></canvas>
@@ -224,11 +211,11 @@ function lv(k){lk=k;const L=LV[k];clearInterval(wt);$('#lvbox').innerHTML=`<div 
 function dr(){const c=$('#dc'),x=c.getContext('2d');x.clearRect(0,0,c.width,c.height);let d=0;const p=e=>{const r=c.getBoundingClientRect();return[(e.clientX-r.left)*c.width/r.width,(e.clientY-r.top)*c.height/r.height]};c.onpointerdown=e=>{d=1;x.beginPath();x.moveTo(...p(e))};c.onpointermove=e=>{if(d){x.lineTo(...p(e));x.stroke()}};c.onpointerup=c.onpointerleave=()=>d=0;x.lineWidth=3;x.lineCap='round'}
 function ltm(){clearInterval(wt);let t=600;wt=setInterval(()=>{t--;$('#lt').textContent=fmt(t);if(t<=0){clearInterval(wt);ding()}},1000)}
 function lis(){say($('#wr').value,.9)}
-function chkW(){const t=$('#wr').value.toLowerCase(),w=t.split(/\s+/).filter(Boolean).length,m=[['beach','🏖️ beaches'],['touris','✈️ tourists'],['pearl','⚪ pearls']];if(lk!=='C')m.push(['because','💬 because']);if(lk==='A')m.push(['but','⚖️ a contrast (but / however)']);const miss=m.filter(x=>!(x[0]==='but'?/\b(but|however|bad)\b/.test(t):t.includes(x[0]))).map(x=>x[1]);if(w<LV[lk].min)$('#wfb').textContent='✍️ Write more ('+w+'/'+LV[lk].min+' words)';else if(miss.length)$('#wfb').textContent='💡 Add: '+miss.join(', ');else{award('wr',10);$('#wfb').textContent='🌟 Excellent paragraph!'}}
+function chkW(){const t=$('#wr').value.toLowerCase(),w=t.split(/\s+/).filter(Boolean).length,m=[['beach','🏖️ beaches'],['touris','🧳 tourists'],['pearl','⚪ pearls']];if(lk!=='C')m.push(['because','💬 because']);if(lk==='A')m.push(['but','⚖️ but / however']);const miss=m.filter(x=>!(x[0]==='but'?/\b(but|however|bad)\b/.test(t):t.includes(x[0]))).map(x=>x[1]);if(w<LV[lk].min)$('#wfb').textContent='✍️ Write more ('+w+'/'+LV[lk].min+' words)';else if(miss.length)$('#wfb').textContent='💡 Add: '+miss.join(', ');else{award('wr',10);$('#wfb').textContent='🌟 Excellent!'}}
 lv('C');
-function result(){$('#res').textContent='⭐ '+score+' / 150';const p=score/150;$('#rank').innerHTML=p>.8?'🏅 Ocean Champion! بطل المحيط':p>.5?'🐬 Great Diver! غواص رائع':'🐠 Keep swimming! واصل المحاولة'}
-function confetti(){['🎉','🐠','⭐','🐙','🫧','🐢'].forEach((e,k)=>{for(let i=0;i<6;i++){const s=document.createElement('span');s.className='cf';s.textContent=e;s.style.left=Math.random()*95+'vw';s.style.animationDelay=Math.random()*1.5+'s';document.body.append(s);setTimeout(()=>s.remove(),5000)}})}
-/* ---------- timer & picker ---------- */
+function result(){$('#res').textContent='⭐ '+score+' / 130';const p=score/130;$('#rank').textContent=p>.8?'🏅 Ocean Champion!':p>.5?'🐬 Great Diver!':'🐠 Keep swimming!'}
+function confetti(){['🎉','🐠','⭐','🐙','🫧','🐢'].forEach(e=>{for(let i=0;i<6;i++){const s=document.createElement('span');s.className='cf';s.textContent=e;s.style.left=Math.random()*95+'vw';s.style.animationDelay=Math.random()*1.5+'s';document.body.append(s);setTimeout(()=>s.remove(),5000)}})}
+/* timer and picker */
 let ti,tl=120;const fmt=s=>String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
 function tstart(){clearInterval(ti);if(tl<=0||$('#td').dataset.s!=='r')tl=+$('#tmin').value*60;$('#td').dataset.s='r';ti=setInterval(()=>{tl--;$('#td').textContent=fmt(tl);if(tl<=0){clearInterval(ti);$('#td').dataset.s='';$('#td').textContent='⏰ Time!';ding();setTimeout(ding,300)}},1000);$('#td').textContent=fmt(tl)}
 function tstop(){clearInterval(ti)}
